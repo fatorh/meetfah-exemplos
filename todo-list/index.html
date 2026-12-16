@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>Todo list</title>
+  <link rel="stylesheet" href="style.css" />
+  <main>
+    <h1>Todo list</h1>
+    <form id="form">
+      <label for="text">New task</label>
+      <input id="text" required maxlength="120" />
+      <button>Add</button>
+    </form>
+    <ul id="list"></ul>
+    <p id="left" aria-live="polite"></p>
+  </main>
+  <script type="module" src="app.js"></script>
+</html>

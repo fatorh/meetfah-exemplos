@@ -1,0 +1,1 @@
+{ "name": "support-triage", "private": true, "type": "module", "scripts": { "test": "bun test", "eval": "bun evals/run.ts" } }

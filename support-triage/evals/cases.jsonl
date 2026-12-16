@@ -1,0 +1,24 @@
+{"text":"I was charged twice this month","area":"billing"}
+{"text":"Can I get a refund?","area":"billing"}
+{"text":"Where do I find the invoice for November?","area":"billing"}
+{"text":"You took money for an order I cancelled","area":"billing"}
+{"text":"My card was refused but the order shows as paid","area":"billing"}
+{"text":"The price on the bill is not the one I saw","area":"billing"}
+{"text":"I paid and the courier says the order does not exist","area":"billing"}
+{"text":"My package has not arrived","area":"delivery"}
+{"text":"The courier left the box with the wrong neighbour","area":"delivery"}
+{"text":"How do I change the delivery address?","area":"delivery"}
+{"text":"Tracking has said the same thing since Monday","area":"delivery"}
+{"text":"It is three days late","area":"delivery"}
+{"text":"Do you ship to islands?","area":"delivery"}
+{"text":"I forgot my password","area":"access"}
+{"text":"The login page goes blank","area":"access"}
+{"text":"My account is locked","area":"access"}
+{"text":"I never get the code by email","area":"access"}
+{"text":"I cannot sign in on my new phone","area":"access"}
+{"text":"It keeps throwing me out every five minutes","area":"access"}
+{"text":"Do you have this in blue?","area":"other"}
+{"text":"Great service, thank you","area":"other"}
+{"text":"Are you hiring?","area":"other"}
+{"text":"The box arrived open and one piece is missing","area":"delivery"}
+{"text":"Nobody answers me","area":"other"}
